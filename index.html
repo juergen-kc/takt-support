@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>takt — Support</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<span class="wordmark">takt</span>
+
+<h1>A glance at your car, while you drive it.</h1>
+<p class="sub">Support and answers.</p>
+
+<p>takt reads live data from your car through a Bluetooth OBD-II adapter and
+shows the few numbers worth seeing at speed — then, once you park, a short
+read on the drive you just finished. It runs entirely on your iPhone.</p>
+
+<h2>What you need</h2>
+<ul>
+  <li>An iPhone running iOS 18 or later.</li>
+  <li>An <strong>ELM327-class Bluetooth&nbsp;LE</strong> OBD-II adapter.
+      Bluetooth Classic and Wi-Fi adapters will not work.</li>
+  <li>A car with an OBD-II port — standard on essentially every car sold in
+      the US since 1996.</li>
+</ul>
+
+<h2>Which cars work</h2>
+<p>Two cars have been measured signal by signal against the vehicle itself,
+and takt has a purpose-built screen for each:</p>
+<ul>
+  <li><strong>2024 Toyota Tundra</strong></li>
+  <li><strong>2024 Volkswagen ID.4</strong></li>
+</ul>
+
+<p>For every other car, takt asks what it supports and shows what it finds.
+Most petrol and diesel cars will produce a working glance — engine speed,
+coolant temperature, load, fuel level, battery voltage — because those values
+are part of the OBD-II standard.</p>
+
+<div class="note">
+Being straight with you: this is the part that has not been proven on a wide
+range of cars. What your car reports depends on the manufacturer, and takt
+will only ever show values it can actually read and trust. If a number is
+missing, that is takt declining to guess rather than takt failing. If your car
+comes up thin, send a session log and it can usually be improved.
+</div>
+
+<p>Electric cars other than the ID.4 are the current gap: the values that
+matter on an EV are mostly manufacturer-specific rather than standard, so
+support has to be built one car at a time.</p>
+
+<h2>Try it without a car</h2>
+<p>Tap <strong>SAMPLE DRIVE</strong> on the first screen. It replays a real
+recorded drive through the whole app, so you can see exactly what takt does
+before buying an adapter.</p>
+
+<h2>CarPlay and the Lock Screen</h2>
+<p>If your car has CarPlay, takt shows the same live values there. During a
+drive it also runs a Live Activity, so distance and the value worth watching
+stay on your Lock Screen and Dynamic Island.</p>
+
+<h2>Connecting</h2>
+<p>Plug the adapter in, start the car, and open takt. The first connection can
+take a minute or two while the adapter wakes up and takt works out what it is
+talking to — this is normal and only slow the first time.</p>
+<p>If it sits on <em>looking for adapter</em>: check the adapter is seated
+firmly, that the ignition is on, and that no other OBD app is holding the
+connection. Only one app can use an adapter at a time.</p>
+
+<h2>Sending a session log</h2>
+<p>takt keeps a log of every session, and that log is usually enough to
+diagnose anything that went wrong. Open the <strong>Files</strong> app, go to
+<em>On My iPhone → takt</em>, pick the most recent log, and mail it over. The
+logs contain adapter traffic and nothing personal — no location, no VIN, no
+account of any kind.</p>
+
+<h2>Known limits</h2>
+<ul>
+  <li>The display is landscape and imperial (°F, miles).</li>
+  <li>takt reads codes but does not clear them.</li>
+  <li>Values that could not be verified against a real vehicle are not shown
+      rather than shown with a guess behind them.</li>
+</ul>
+
+<h2>Contact</h2>
+<p><a href="mailto:juergen@klaassen.consulting">juergen@klaassen.consulting</a>
+— questions, adapters that misbehave, and cars you would like supported.</p>
+
+<hr>
+<footer>takt · <a href="privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
